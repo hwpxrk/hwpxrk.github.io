@@ -1,6 +1,16 @@
 source "https://rubygems.org"
 
-gemspec
+# Jekyll
+gem "jekyll", "~> 4.4"
 
+# Dependencies
 gem "bigdecimal"
-gem "jekyll-archives"
+gem "faraday-retry", "~> 2.0"
+
+# Jekyll Plugins
+gem "jekyll-paginate", "~> 1.1"
+gem "jekyll-sitemap", "~> 1.3"
+gem "jekyll-gist", "~> 1.5"
+gem "jekyll-feed", "~> 0.1"
+gem "jekyll-include-cache", "~> 0.1"
+gem "jekyll-archives", "~> 2.3"
