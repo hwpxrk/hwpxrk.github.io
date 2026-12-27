@@ -193,6 +193,8 @@ exclude:
   - node_modules
   - package.json
   - package-lock.json
+  - eslint.config.mjs
+  - stylelint.config.mjs
   - Rakefile
   - README
   - tmp

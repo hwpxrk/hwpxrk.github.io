@@ -1,0 +1,28 @@
+{
+    "plugins": ["@shopify/prettier-plugin-liquid"],
+
+    "printWidth": 88,
+    "tabWidth": 4,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": false,
+    "quoteProps": "as-needed",
+    "trailingComma": "es5",
+    "bracketSpacing": true,
+    "bracketSameLine": false,
+    "arrowParens": "always",
+    "endOfLine": "lf",
+    "proseWrap": "preserve",
+
+    "overrides": [
+        {
+            "files": [
+                "_includes/asterisk/**/*.html",
+                "_layouts/asterisk/**/*.html"
+            ],
+            "options": {
+                "parser": "liquid-html"
+            }
+        }
+    ]
+}

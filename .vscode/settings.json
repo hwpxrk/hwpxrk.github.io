@@ -1,0 +1,21 @@
+{
+    "files.associations": {
+        "*.html": "html"
+    },
+
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit",
+        "source.fixAll.stylelint": "explicit"
+    },
+
+    "[yaml]": {
+        "editor.formatOnSave": false
+    },
+
+    "markdown.extension.toc.updateOnSave": false,
+
+    "stylelint.validate": ["scss"]
+}

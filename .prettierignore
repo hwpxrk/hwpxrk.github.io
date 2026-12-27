@@ -1,0 +1,13 @@
+# Ignore all files
+*
+!*/
+
+# asterisk HTML
+!/_includes/asterisk/**/*.html
+!/_layouts/asterisk/**/*.html
+
+# asterisk SCSS
+!/_sass/asterisk/**/*.scss
+
+# asterisk JavaScript
+!/assets/js/asterisk/**/*.js
