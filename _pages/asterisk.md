@@ -1,0 +1,5 @@
+---
+title: "asterisk"
+
+permalink: "/asterisk/"
+---
