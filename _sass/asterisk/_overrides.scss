@@ -1,6 +1,33 @@
 /* Minimal Mistakes Theme Override */
 
+@use "sass:color";
+
+/* Font Size */
+
 $doc_font_size: $root_font_size;
 $doc_font_size_medium: $root_font_size;
 $doc_font_size_large: $root_font_size;
 $doc_font_size_x_large: $root_font_size;
+
+/* Colors */
+
+$background_color: $white;
+$code_background_color: $white;
+$code_background_color_dark: $light_gray;
+$text_color: $black;
+$muted_text_color: $dark_gray;
+$border_color: $lighter_gray;
+$form_background_color: $lighter_gray;
+$footer_background_color: $lighter_gray;
+
+$primary_color: $blue;
+$success_color: $green;
+$warning_color: $orange;
+$danger_color: $red;
+$info_color: $light_blue;
+$focus_color: $primary_color;
+$active_color: color.mix($white, $primary_color, 80%);
+
+$link_color: $blue;
+$masthead_link_color: $dark_gray;
+$masthead_link_color_hover: $black;
